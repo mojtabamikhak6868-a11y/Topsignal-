@@ -15,7 +15,6 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
-          cache: true
       - run: flutter create --platforms=android --project-name topsignal .
       - name: Fix Android Manifest for Internet
         run: |
